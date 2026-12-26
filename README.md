@@ -1,6 +1,6 @@
 # NowPlayingX
 
-A [TidaLuna](https://github.com/Inrixia/TidaLuna) plugin that restores the old text when you share a song or video to X:
+A [TidaLuna](https://github.com/Inrixia/TidaLuna) plugin that adds a **Share on X** button to the menu of a song or video, with the old text:
 
 ```
 #NowPlaying Artist name "Song name" on @TIDAL

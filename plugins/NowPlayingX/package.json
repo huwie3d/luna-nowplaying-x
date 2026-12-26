@@ -1,6 +1,6 @@
 {
 	"name": "NowPlayingX",
-	"description": "Restores the old #NowPlaying text when you share a TIDAL track or video to X",
+	"description": "Adds a Share on X button with the #NowPlaying text to TIDAL tracks and videos",
 	"author": { "name": "huwie3d", "url": "https://github.com/huwie3d" },
 	"exports": "./src/index.ts"
 }

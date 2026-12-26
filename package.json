@@ -1,6 +1,6 @@
 {
 	"name": "luna-nowplaying-x",
-	"description": "Restores the old #NowPlaying text when sharing from TIDAL to X",
+	"description": "Shares TIDAL tracks to X with the #NowPlaying text",
 	"type": "module",
 	"scripts": {
 		"watch": "concurrently \"pnpm:build --watch\" pnpm:serve",
